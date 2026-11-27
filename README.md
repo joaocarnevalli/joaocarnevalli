@@ -27,4 +27,4 @@ linkedin  linkedin.com/in/joaocarnevalli
 joao@sec:~$ █
 ```
 
-[site](https://joaocarnevalli.joaocarnevalli-sec.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/joaocarnevalli/) · [Campeão do Challenge de Defesa Cibernética 2023 com o SBT](https://github.com/GiovanniGianin1/Pryda_SBT)
+[Site](https://joaocarnevalli.joaocarnevalli-sec.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/joaocarnevalli/)
