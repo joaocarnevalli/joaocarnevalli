@@ -1,4 +1,4 @@
-<a href="https://joaocarnevalli.joaocarnevalli-sec.workers.dev/">
+<a href="https://joao.carnevalli.workers.dev/">
   <img src="banner.png" alt="João Carnevalli · Security Engineer · blue team" width="100%">
 </a>
 
@@ -27,4 +27,4 @@ linkedin  linkedin.com/in/joaocarnevalli
 joao@sec:~$ █
 ```
 
-[Site](https://joaocarnevalli.joaocarnevalli-sec.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/joaocarnevalli/)
+[Site](https://joao.carnevalli.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/joaocarnevalli/)
