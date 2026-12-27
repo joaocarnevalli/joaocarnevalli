@@ -17,7 +17,7 @@ Blue team de ponta a ponta:
 incidentes, vulnerabilidades,
 risco de terceiros, segurança
 de IA e automação.
-Comecei no CSIRT da Sodexo.
+
 
 joao@sec:~$ cat stack.txt
 python · powershell · bash
