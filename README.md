@@ -3,7 +3,7 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/topo-celular-escuro.svg">
     <source media="(max-width: 600px)" srcset="assets/topo-celular-claro.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/topo-grande-escuro.svg">
-    <img src="assets/topo-grande-claro.svg" alt="João Carnevalli, Security Engineer, blue team" width="100%">
+    <img src="assets/topo-grande-claro.svg" alt="João Carnevalli, Security Engineer" width="100%">
   </picture>
 </a>
 
